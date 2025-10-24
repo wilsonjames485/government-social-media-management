@@ -1,1 +1,3 @@
 # Government Social Media Management
+
+Blockchain solution designed to manage government social media operations with full transparency and accountability. This Clarity contract handles content post tracking with platform-specific engagement metrics, crisis alert management with severity levels and response tracking, and comprehensive analytics recording. Government agencies can publish content with hash references, monitor crisis situations with automatic timestamping, and record periodic performance metrics including sentiment analysis. The platform uses stacks-block-height for immutable timestamping and implements proper agency-based access controls throughout.
